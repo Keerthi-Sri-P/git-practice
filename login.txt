@@ -1,1 +1,2 @@
 Creating a feature called login
+Login is made easy
